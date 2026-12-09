@@ -2,7 +2,7 @@
 body {
     font-family: Arial, sans-serif;
     margin: 20px;
-    color: #333;
+    color: #952222;
     text-align: center;
 
     cursor: url('cursor.png') 0 0, auto;
@@ -44,10 +44,10 @@ h1 {
     padding-bottom: 5px;
 }
 h2 {
-    color: #6A0DAD;
+    color: #01531c;
 }
 h3 {
-    color: #82750B;
+    color: #000d56;
 }
 
 /* Paragraphs and links */
@@ -55,7 +55,7 @@ p {
     line-height: 1.6;
 }
 a {
-    color: blue;
+    color: rgb(64, 0, 0);
     text-decoration: none;
 }
 a:hover {
@@ -90,7 +90,7 @@ th, td {
     text-align: left;
 }
 th {
-    background-color: #eee;
+    background-color: #cd2727;
 }
 
 /* Form */

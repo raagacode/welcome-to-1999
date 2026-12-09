@@ -29,8 +29,8 @@ History of internet and practice HTML/CSS repo
 Save after each change and watch your page update.
 
 **HTML** (in `index.html`)
-1. Change the words inside an `<h1>` heading.
-2. Rewrite one `<p>` paragraph in your own words.
+1. Change the words inside an `<h1>` heading.    done
+2. Rewrite one `<p>` paragraph in your own words. 
 3. Add **bold** or *italic* text with `<b>` or `<i>`.
 4. Change where a link goes by editing the `href="..."` in an `<a>` tag.
 5. Swap an image by changing the `src="..."` in an `<img>` tag (try a GIF from Gifcities).
